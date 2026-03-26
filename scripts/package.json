@@ -1,0 +1,11 @@
+{
+  "name": "seed-scripts",
+  "private": true,
+  "type": "commonjs",
+  "scripts": {
+    "seed:questions": "node seed_questions.js"
+  },
+  "dependencies": {
+    "firebase-admin": "^12.0.0"
+  }
+}
